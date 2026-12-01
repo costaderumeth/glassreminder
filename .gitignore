@@ -1,0 +1,9 @@
+# Personal user data & local caches (never commit)
+data.json
+data.json.tmp
+data.json.broken-*
+*.wav
+*.log
+backup-*/
+promo/
+videos/
