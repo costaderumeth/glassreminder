@@ -17,9 +17,6 @@
   <a href="https://github.com/costaderumeth/glassreminder/releases/latest/download/GlassReminders-Setup.exe">
     <img alt="Download Windows Installer" src="https://img.shields.io/badge/Download-GlassReminders--Setup.exe-8B5CF6?style=for-the-badge&logo=windows&logoColor=white" />
   </a>
-  <a href="#-sponsor-ruben-ai--open-tools">
-    <img alt="Sponsor RUBEN AI" src="https://img.shields.io/badge/Sponsor-RUBEN%20AI-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" />
-  </a>
   <img alt="Platform" src="https://img.shields.io/badge/Windows-10%20%26%2011-0A0A0C?style=for-the-badge" />
   <img alt="Privacy" src="https://img.shields.io/badge/Privacy-100%25%20Local%20DPAPI-22C55E?style=for-the-badge" />
 </p>
@@ -78,24 +75,6 @@
 - **Encrypted on your PC:** Clipboard history, connected-app preferences, and optional OAuth tokens are encrypted with Windows **DPAPI** inside `%LOCALAPPDATA%\GlassReminders`.
 - **Read-only notifications:** Notification text is displayed on the island and immediately forgotten.
 - **Local named pipe IPC:** `--done` / `--progress` hooks use a private per-user Windows named pipe — zero open network ports.
-
----
-
-## 💖 Sponsor RUBEN AI & Open Tools
-
-We're building **free, privacy-first Windows tools** (like **Glass Reminders**) alongside our upcoming flagship **RUBEN AI** desktop assistant and workflow platform.
-
-We are actively looking for **sponsors, AI API/compute partners, and launch collaborators** to help fund development and reach thousands of developers, 3D/Blender creators, and Windows power users through our open-source repos, website, YouTube explainers, and Instagram Reels.
-
-| Tier | Contribution | Benefits |
-|---|---|---|
-| **Community Backer** | `$100` / mo or one-time | Logo & link on this GitHub README + RUBEN Website + early RUBEN AI beta access |
-| **AI Launch Partner** | `$500` / launch campaign | Featured placement in our YouTube & Instagram motion-graphics launch reels + README + Website + release notes |
-| **Headline AI Sponsor** | Custom (Cash or API / Compute Credits) | Official *"Supported by"* lockup inside RUBEN AI, bespoke Solair-style explainer reel, and deep technical integration showcase |
-
-**Interested in sponsoring our upcoming AI launch or partnering with RUBEN?**
-- Email: **[romarumeth@gmail.com](mailto:romarumeth@gmail.com)**
-- GitHub: **[@costaderumeth](https://github.com/costaderumeth)**
 
 ---
 
